@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LeafCure 360</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 🌿 Navbar -->
+  <nav class="navbar glass">
+    <div class="brand">🌱 LeafCure 360</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul class="nav-links" id="nav-links">
+      <li class="active">Home</li>
+      <li>About</li>
+      <li>Leaf Uses</li>
+      <li>Symptoms</li>
+      <li>Cultivation</li>
+    </ul>
+  </nav>
+
+  <!-- 🍃 Hero Section -->
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Welcome to <span class="highlight">LeafCure 360</span></h1>
+      <p class="hero-sub">
+        Discover the healing power of nature — 30+ medicinal leaves, remedies, and easy cultivation tips.
+      </p>
+      <a href="#" class="btn hero-btn">🌿 Explore Leaves</a>
+    </div>
+  </header>
+
+  <!-- 🌱 About Section -->
+  <section id="about" class="page hidden fade">
+    <h2>About LeafCure 360</h2>
+    <p>
+      LeafCure 360 bridges ancient herbal knowledge with modern simplicity. 
+      Learn how each leaf supports natural health and sustainable living.
+    </p>
+  </section>
+
+  <!-- 🌿 Leaf Uses -->
+  <section id="leaf-uses" class="page hidden fade">
+    <h2>🌿 Explore Medicinal Leaf Uses</h2>
+    <div class="form-group">
+      <label for="leafSelect">Select a Leaf:</label>
+      <select id="leafSelect" class="styled-select">
+        <option value="">-- Choose a Leaf --</option>
+      </select>
+    </div>
+
+    <div id="leafInfo" class="leaf-card hidden card glass">
+      <h3 id="leafName"></h3>
+      <p><strong>Scientific Name:</strong> <span id="scientificName"></span></p>
+      <p><strong>Uses:</strong></p>
+      <ul id="usesList"></ul>
+    </div>
+  </section>
+
+  <!-- 💊 Symptoms -->
+  <section id="symptoms" class="page hidden fade">
+    <h2>💊 Symptoms-Based Recommendations</h2>
+    <div class="form-group">
+      <label for="symptomSelect">Select a Symptom:</label>
+      <select id="symptomSelect" class="styled-select">
+        <option value="">-- Choose a Symptom --</option>
+      </select>
+    </div>
+    <div id="symptomResults" class="cards"></div>
+  </section>
+
+  <!-- 🌾 Cultivation -->
+  <section id="cultivation" class="page hidden fade">
+    <h2>🌾 Cultivation Guidance</h2>
+    <div class="filters">
+      <div class="filter-box">
+        <label>Soil Type:</label>
+        <select id="soilSelect" class="styled-select"><option value="">Any</option></select>
+      </div>
+
+      <div class="filter-box">
+        <label>Season:</label>
+        <select id="seasonSelect" class="styled-select"><option value="">Any</option></select>
+      </div>
+
+      <div class="filter-box">
+        <label>Water Availability:</label>
+        <select id="waterSelect" class="styled-select"><option value="">Any</option></select>
+      </div>
+
+      <button id="filterBtn" class="btn small">Find Plants</button>
+    </div>
+    <div id="cultivationResults" class="cards"></div>
+  </section>
+
+  <!-- 🌼 Footer -->
+  <footer class="footer glass">
+    <small>© 2025 LeafCure 360 — For educational purposes only</small>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav-links");
+    toggle.onclick = () => nav.classList.toggle("open");
+  </script>
+</body>
+</html>

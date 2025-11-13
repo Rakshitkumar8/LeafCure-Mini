@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Tulsi",
+    "scientific_name": "Ocimum tenuiflorum",
+    "uses": ["Boosts immunity", "Relieves cold and cough", "Reduces stress"],
+    "symptoms": ["cold", "cough", "stress"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Neem",
+    "scientific_name": "Azadirachta indica",
+    "uses": ["Purifies blood", "Treats acne", "Heals wounds"],
+    "symptoms": ["skin infection", "acne", "wounds"],
+    "cultivation": { "soil_type": "sandy", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Aloe Vera",
+    "scientific_name": "Aloe barbadensis miller",
+    "uses": ["Soothes burns", "Improves digestion", "Promotes skin health"],
+    "symptoms": ["burns", "constipation", "dry skin"],
+    "cultivation": { "soil_type": "sandy", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Peppermint",
+    "scientific_name": "Mentha piperita",
+    "uses": ["Relieves headache", "Aids digestion", "Soothes sore throat"],
+    "symptoms": ["indigestion", "headache", "sore throat"],
+    "cultivation": { "soil_type": "loamy", "season": "winter", "water_availability": "high" }
+  },
+  {
+    "name": "Curry Leaf",
+    "scientific_name": "Murraya koenigii",
+    "uses": ["Improves eyesight", "Aids digestion", "Controls cholesterol"],
+    "symptoms": ["poor digestion", "high cholesterol"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "moderate" }
+  },
+  {
+    "name": "Brahmi",
+    "scientific_name": "Bacopa monnieri",
+    "uses": ["Enhances memory", "Reduces anxiety", "Improves focus"],
+    "symptoms": ["memory loss", "anxiety"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "high" }
+  },
+  {
+    "name": "Ashwagandha",
+    "scientific_name": "Withania somnifera",
+    "uses": ["Boosts energy", "Reduces stress", "Improves sleep"],
+    "symptoms": ["stress", "fatigue", "insomnia"],
+    "cultivation": { "soil_type": "sandy", "season": "winter", "water_availability": "low" }
+  },
+  {
+    "name": "Giloy",
+    "scientific_name": "Tinospora cordifolia",
+    "uses": ["Boosts immunity", "Reduces fever", "Detoxifies body"],
+    "symptoms": ["fever", "weakness"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Hibiscus",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "uses": ["Promotes hair growth", "Lowers blood pressure", "Improves skin"],
+    "symptoms": ["hair fall", "high blood pressure"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "high" }
+  },
+  {
+    "name": "Lemongrass",
+    "scientific_name": "Cymbopogon citratus",
+    "uses": ["Relieves anxiety", "Improves digestion", "Fights infections"],
+    "symptoms": ["anxiety", "indigestion", "flu"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Gotu Kola",
+    "scientific_name": "Centella asiatica",
+    "uses": ["Improves circulation", "Heals wounds", "Enhances brain function"],
+    "symptoms": ["memory loss", "poor blood circulation"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "high" }
+  },
+  {
+    "name": "Betel Leaf",
+    "scientific_name": "Piper betle",
+    "uses": ["Improves digestion", "Prevents bad breath", "Heals wounds"],
+    "symptoms": ["indigestion", "mouth infection"],
+    "cultivation": { "soil_type": "loamy", "season": "monsoon", "water_availability": "moderate" }
+  },
+  {
+    "name": "Eucalyptus",
+    "scientific_name": "Eucalyptus globulus",
+    "uses": ["Relieves congestion", "Fights cold", "Disinfects wounds"],
+    "symptoms": ["cold", "cough"],
+    "cultivation": { "soil_type": "sandy", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Guava Leaf",
+    "scientific_name": "Psidium guajava",
+    "uses": ["Controls diarrhea", "Promotes oral health", "Reduces acne"],
+    "symptoms": ["diarrhea", "acne"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Basil",
+    "scientific_name": "Ocimum basilicum",
+    "uses": ["Aids digestion", "Reduces inflammation", "Fights infection"],
+    "symptoms": ["indigestion", "infection"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Henna",
+    "scientific_name": "Lawsonia inermis",
+    "uses": ["Cools the body", "Strengthens hair", "Heals wounds"],
+    "symptoms": ["headache", "hair fall"],
+    "cultivation": { "soil_type": "sandy", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Moringa",
+    "scientific_name": "Moringa oleifera",
+    "uses": ["Rich in nutrients", "Boosts energy", "Supports immunity"],
+    "symptoms": ["weakness", "fatigue"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Papaya Leaf",
+    "scientific_name": "Carica papaya",
+    "uses": ["Increases platelet count", "Aids digestion", "Fights malaria"],
+    "symptoms": ["dengue", "indigestion"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "moderate" }
+  },
+  {
+    "name": "Coriander Leaf",
+    "scientific_name": "Coriandrum sativum",
+    "uses": ["Detoxifies body", "Improves digestion", "Reduces cholesterol"],
+    "symptoms": ["high cholesterol", "poor digestion"],
+    "cultivation": { "soil_type": "loamy", "season": "winter", "water_availability": "moderate" }
+  },
+  {
+    "name": "Bay Leaf",
+    "scientific_name": "Laurus nobilis",
+    "uses": ["Improves metabolism", "Relieves cold", "Controls diabetes"],
+    "symptoms": ["cold", "diabetes"],
+    "cultivation": { "soil_type": "loamy", "season": "winter", "water_availability": "moderate" }
+  },
+  {
+    "name": "Fenugreek Leaf",
+    "scientific_name": "Trigonella foenum-graecum",
+    "uses": ["Controls blood sugar", "Improves digestion", "Stimulates hair growth"],
+    "symptoms": ["diabetes", "indigestion"],
+    "cultivation": { "soil_type": "clay", "season": "winter", "water_availability": "moderate" }
+  },
+  {
+    "name": "Spinach",
+    "scientific_name": "Spinacia oleracea",
+    "uses": ["Improves eyesight", "Boosts hemoglobin", "Strengthens bones"],
+    "symptoms": ["anemia", "weak bones"],
+    "cultivation": { "soil_type": "loamy", "season": "winter", "water_availability": "high" }
+  },
+  {
+    "name": "Cinnamon Leaf",
+    "scientific_name": "Cinnamomum verum",
+    "uses": ["Reduces blood sugar", "Improves mood", "Fights bacteria"],
+    "symptoms": ["diabetes", "infection"],
+    "cultivation": { "soil_type": "clay", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Bamboo Leaf",
+    "scientific_name": "Bambusa vulgaris",
+    "uses": ["Improves skin tone", "Reduces cholesterol", "Heals wounds"],
+    "symptoms": ["skin infection", "high cholesterol"],
+    "cultivation": { "soil_type": "loamy", "season": "monsoon", "water_availability": "high" }
+  },
+  {
+    "name": "Tulip Tree Leaf",
+    "scientific_name": "Liriodendron tulipifera",
+    "uses": ["Antioxidant", "Anti-inflammatory", "Pain relief"],
+    "symptoms": ["inflammation", "pain"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  },
+  {
+    "name": "Pandan Leaf",
+    "scientific_name": "Pandanus amaryllifolius",
+    "uses": ["Reduces fever", "Aromatherapy", "Relieves joint pain"],
+    "symptoms": ["fever", "joint pain"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "moderate" }
+  },
+  {
+    "name": "Lemon Balm",
+    "scientific_name": "Melissa officinalis",
+    "uses": ["Calms anxiety", "Improves sleep", "Heals cold sores"],
+    "symptoms": ["anxiety", "insomnia"],
+    "cultivation": { "soil_type": "loamy", "season": "winter", "water_availability": "moderate" }
+  },
+  {
+    "name": "Turmeric Leaf",
+    "scientific_name": "Curcuma longa",
+    "uses": ["Reduces inflammation", "Improves skin health", "Boosts immunity"],
+    "symptoms": ["inflammation", "weak immunity"],
+    "cultivation": { "soil_type": "clay", "season": "monsoon", "water_availability": "moderate" }
+  },
+  {
+    "name": "Sandalwood Leaf",
+    "scientific_name": "Santalum album",
+    "uses": ["Cools body", "Improves complexion", "Heals acne"],
+    "symptoms": ["acne", "skin irritation"],
+    "cultivation": { "soil_type": "sandy", "season": "summer", "water_availability": "low" }
+  },
+  {
+    "name": "Holy Basil (Vana Tulsi)",
+    "scientific_name": "Ocimum gratissimum",
+    "uses": ["Boosts immunity", "Reduces respiratory issues", "Improves mood"],
+    "symptoms": ["asthma", "stress", "cold"],
+    "cultivation": { "soil_type": "loamy", "season": "summer", "water_availability": "moderate" }
+  }
+]
